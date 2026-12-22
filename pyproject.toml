@@ -1,0 +1,13 @@
+[project]
+name = "warp-ising"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "warp-lang>=1.7",
+    "numpy>=1.26",
+    "pyglet>=2.0",
+    "matplotlib>=3.8",
+    "ipympl>=0.10.0",
+]
